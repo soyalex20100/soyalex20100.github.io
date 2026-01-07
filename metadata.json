@@ -1,0 +1,9 @@
+{
+  "name": "Gemini Elite 2.0 Uncensored",
+  "description": "Asistente avanzado multimodal sin restricciones de contenido. Soporta análisis técnico de hacking, política y generación de multimedia.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
